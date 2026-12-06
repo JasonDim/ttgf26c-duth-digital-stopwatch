@@ -1,6 +1,6 @@
 ## How it works
 
-This design implements a synchronous **MM:SS digital stopwatch (00:00 to 59:59)** in Verilog targeting the Tiny Tapeout SKY130A shuttle.
+This design implements a synchronous **MM:SS digital stopwatch (00:00 to 59:59)** in Verilog targeting the Tiny Tapeout GF180MCU shuttle TTGF26c (`gf180mcuD`).
 
 - **Clock Divider:** Scales the 10 MHz system clock down to a 1 Hz tick using a 24-bit counter (`div_limit = 9,999,999`). Two auxiliary modes (`fast_10x` and `sim_mode`) reduce the division ratio for hardware demonstrations and RTL/gate-level verification.
 - **BCD Counter Chain:** Four cascaded 4-bit BCD registers (`sec_ones`, `sec_tens`, `min_ones`, `min_tens`) implement modulo-60 counting for seconds and minutes.

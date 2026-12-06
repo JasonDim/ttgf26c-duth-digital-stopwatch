@@ -1,10 +1,10 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg)
 
-# Tiny Tapeout SKY130A — Digital Stopwatch (`00:00` – `59:59`)
+# Tiny Tapeout GF180MCU (TTGF26c) — Digital Stopwatch (`00:00` – `59:59`)
 
 - **Top-level module:** `tt_um_artemisgouvi_stopwatch`
 - **Author:** Artemis Gκouvi
-- **Target Technology:** SkyWater 130nm (`SKY130A`) — 1×1 Tile (`10 MHz` clock)
+- **Target Technology:** GlobalFoundries 180nm (`gf180mcuD`, shuttle TTGF26c; originally SkyWater 130nm `SKY130A`) — 1×1 Tile (`10 MHz` clock)
 
 ## Overview
 
