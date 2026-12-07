@@ -1,23 +1,23 @@
 ![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg)
 
-# Tiny Tapeout GF180MCU (TTGF26c) — Digital Stopwatch (`00:00` – `59:59`)
+# Digital Stopwatch (00:00–59:59)
 
-> ## Original student project: GF180MCU adaptation
-> This project was originally designed and developed by **Artemis Gkouvi** as part of the Integrated Circuit Design
-> course at Democritus University of Thrace, Greece.
->
-> The original design and intellectual contributions belong to the credited student authors.
->
-> This repository contains the GF180MCU / TTGF26c adaptation, physical implementation and verification of their
-> original design, coordinated by Iason Dimopoulos at the DUTh-FET Lab.
->
-> The original student RTL has been preserved without functional modifications.
->
-> **Original repository: [ArtemisGouvi/ttsky-digital-stopwatch](https://github.com/ArtemisGouvi/ttsky-digital-stopwatch)** (the students' original academic work). This repository is a
-> maintained GF180 adaptation, not a replacement for it. See [AUTHORS.md](AUTHORS.md) for full attribution.
->
-> GF180 operating frequency: **10 MHz** (1x1 tile) · Verification summary: [verification/](verification/README.md)
+Synchronous MM:SS BCD stopwatch (00:00 to 59:59) with 10 MHz clock divider and time-multiplexed 7-segment display output.
 
+- **Contributors:** Artemis Gkouvi ([@ArtemisGouvi](https://github.com/ArtemisGouvi))
+- **Top module:** `tt_um_artemisgouvi_stopwatch`
+- **Technology:** GF180MCU (`gf180mcuD`)
+- **Shuttle:** Tiny Tapeout TTGF26c
+- **Tiles:** 1x1
+- **Clock:** 10 MHz
+- **Documentation:** [docs/info.md](docs/info.md)
+- **3D viewer:** https://jasondim.github.io/ttgf26c-duth-digital-stopwatch/
+- **GF180 verification:** [verification/](verification/README.md)
+- **Original repository:** [ArtemisGouvi/ttsky-digital-stopwatch](https://github.com/ArtemisGouvi/ttsky-digital-stopwatch)
+
+*Historical note:* `report.pdf` describes the original SKY130 implementation. The final GF180MCU results are in [verification/](verification/README.md).
+
+---
 
 - **Top-level module:** `tt_um_artemisgouvi_stopwatch`
 - **Author:** Artemis Gκouvi
